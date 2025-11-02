@@ -1,0 +1,49 @@
+/*
+Theme Name: Evantbiz
+Author: ModinaTheme
+Author URI: https://themeforest.net/user/modinatheme/
+Description: Evantbiz - Conference & Events HTML Template
+Version: 1.1.0
+*/
+
+/*
+=================================
+|***    Table of contents:   ***|
+=================================
+
+1. General styles
+2. Typography
+3. Helpers
+4. Preloader
+5. Go up button
+6. Header and navigation
+7. Hero Section
+8. About us
+9. Services
+10. Fun facts
+11. Projects
+12. Pricing
+13. Testimonial
+14. CTA
+15. Team
+16. Video Banner
+17. Shop
+18. Marquee
+19. Blog
+20. Footer
+
+Main Style file-> assets/css/main.css 
+*/
+.hero-1 .shape-3 {
+    position: absolute;
+    top: 25%!important;
+    left: 20%!important;
+    z-index: 99;
+    border-radius: 56px;
+    border: 2px solid #000;
+    background: #F7CFFF;
+    padding: 12px 22px;
+    transform: rotate(30deg);
+    line-height: 1;
+    z-index: -1;
+}
